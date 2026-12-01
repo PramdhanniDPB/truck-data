@@ -23245,6 +23245,26 @@
         "trnp": "AH - TRIMITRA PERDANA, PT",
         "tipe": "MATERIAL",
         "trucktype": "DT",
+        "nomor_polisi": "B9158XQ",
+        "tahun": 2026,
+        "trnp_code": "AH"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "AH - TRIMITRA PERDANA, PT",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9160XQ",
+        "tahun": 2026,
+        "trnp_code": "AH"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "AH - TRIMITRA PERDANA, PT",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
         "nomor_polisi": "B9414WX",
         "tahun": 2026,
         "trnp_code": "AH"
@@ -30365,6 +30385,26 @@
         "trnp": "CR - Andalan Nusa Pratama, PT",
         "tipe": "MATERIAL",
         "trucktype": "DT",
+        "nomor_polisi": "B9137KYW",
+        "tahun": 2026,
+        "trnp_code": "CR"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "CR - Andalan Nusa Pratama, PT",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9139KYW",
+        "tahun": 2026,
+        "trnp_code": "CR"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "CR - Andalan Nusa Pratama, PT",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
         "nomor_polisi": "B9175YM",
         "tahun": 2026,
         "trnp_code": "CR"
@@ -35282,6 +35322,56 @@
     {
         "id": 1,
         "loct": "CITEUREUP",
+        "trnp": "FH - Lapasu Trading International, PT",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9929SYY",
+        "tahun": 2026,
+        "trnp_code": "FH"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "FH - Lapasu Trading International, PT",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9930SYY",
+        "tahun": 2026,
+        "trnp_code": "FH"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "FH - Lapasu Trading International, PT",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9931SYY",
+        "tahun": 2026,
+        "trnp_code": "FH"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "FH - Lapasu Trading International, PT",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9936SYY",
+        "tahun": 2026,
+        "trnp_code": "FH"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "FH - Lapasu Trading International, PT",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9937SYY",
+        "tahun": 2026,
+        "trnp_code": "FH"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
         "trnp": "G - CIPTARAYA BHINNEKATUNGGAL, P.T.",
         "tipe": "BAG",
         "trucktype": "Bag",
@@ -38095,6 +38185,16 @@
         "trnp": "Q2 - MULTI PRIMA USAHATAMA, P.T.",
         "tipe": "MATERIAL",
         "trucktype": "DT",
+        "nomor_polisi": "B9451PYW",
+        "tahun": 2026,
+        "trnp_code": "Q2"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "Q2 - MULTI PRIMA USAHATAMA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
         "nomor_polisi": "B9618PYV",
         "tahun": 2026,
         "trnp_code": "Q2"
@@ -38836,6 +38936,26 @@
         "tipe": "MATERIAL",
         "trucktype": "DT",
         "nomor_polisi": "B9240BIV",
+        "tahun": 2026,
+        "trnp_code": "QG"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "QG - KARYA TUBAN CEMERLANG (KTC), P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9751UVV",
+        "tahun": 2026,
+        "trnp_code": "QG"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "QG - KARYA TUBAN CEMERLANG (KTC), P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9753UVV",
         "tahun": 2026,
         "trnp_code": "QG"
     },
@@ -40445,6 +40565,16 @@
         "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
         "tipe": "MATERIAL",
         "trucktype": "DT",
+        "nomor_polisi": "B9221UVW",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
         "nomor_polisi": "B9223UVW",
         "tahun": 2026,
         "trnp_code": "RP"
@@ -40926,6 +41056,146 @@
         "tipe": "MATERIAL",
         "trucktype": "DT",
         "nomor_polisi": "B9641UIU",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9649UIR",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9650UIR",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9651UIR",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9652UIR",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9653UIR",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9654UIR",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9655UIR",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9656UIR",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9658UIR",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9659UIR",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9660UIR",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9661UIR",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9662UIR",
+        "tahun": 2026,
+        "trnp_code": "RP"
+    },
+    {
+        "id": 1,
+        "loct": "CITEUREUP",
+        "trnp": "RP - RODA PEMBINA NUSANTARA, P.T.",
+        "tipe": "MATERIAL",
+        "trucktype": "DT",
+        "nomor_polisi": "B9663UIR",
         "tahun": 2026,
         "trnp_code": "RP"
     },
